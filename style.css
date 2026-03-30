@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74b9ff, #dfe6e9);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2d3436;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #2f3640;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cloud-area {
+  margin-bottom: 30px;
+}
+
+.cloud {
+  position: relative;
+  width: 180px;
+  height: 100px;
+  margin: 0 auto 20px;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+.part {
+  position: absolute;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.p1 {
+  width: 70px;
+  height: 70px;
+  left: 20px;
+  top: 25px;
+}
+
+.p2 {
+  width: 90px;
+  height: 90px;
+  left: 55px;
+  top: 5px;
+}
+
+.p3 {
+  width: 70px;
+  height: 70px;
+  left: 110px;
+  top: 25px;
+}
+
+.cloud::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 55px;
+  background: white;
+  left: 25px;
+  top: 45px;
+  border-radius: 30px;
+}
+
+@keyframes flutuar {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+#status {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0984e3;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+button {
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0652dd;
+  transform: scale(1.05);
+}
+
+.info {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.info h2 {
+  margin-bottom: 10px;
+  color: #2d3436;
+}
+
+.info p, .info li {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.info ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 20px;
+  color: #2d3436;
+  font-size: 0.95rem;
+}
