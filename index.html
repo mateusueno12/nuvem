@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Nuvem</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>☁️ Projeto Nuvem</h1>
+      <p>Exemplo simples de armazenamento em nuvem</p>
+    </header>
+
+    <main class="card">
+      <div class="cloud-area">
+        <div class="cloud">
+          <div class="part p1"></div>
+          <div class="part p2"></div>
+          <div class="part p3"></div>
+        </div>
+        <p id="status">Status: Aguardando ação...</p>
+      </div>
+
+      <div class="buttons">
+        <button onclick="uploadArquivo()">Upload</button>
+        <button onclick="salvarNuvem()">Salvar</button>
+        <button onclick="sincronizar()">Sincronizar</button>
+      </div>
+
+      <section class="info">
+        <h2>O que é a Nuvem?</h2>
+        <p>
+          A computação em nuvem permite armazenar arquivos, acessar dados
+          e utilizar serviços pela internet sem depender apenas do computador local.
+        </p>
+
+        <h2>Vantagens</h2>
+        <ul>
+          <li>✔ Acesso de qualquer lugar</li>
+          <li>✔ Backup de arquivos</li>
+          <li>✔ Compartilhamento fácil</li>
+          <li>✔ Sincronização entre dispositivos</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desenvolvido por: Mateus Ueno</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
